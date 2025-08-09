@@ -1,0 +1,82 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgb(38, 38, 221);
+    color: white;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 50px;
+    text-shadow: 3px 3px 3px black;
+}
+
+#kerdes {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#valaszok {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+button.valasz {
+    background-color: #1a86f3;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    min-width: 150px;
+}
+
+button.valasz:hover {
+    background-color: #104e8b;
+}
+
+#nyeremeny {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #ffd700; /* arany szín */
+    text-shadow: 1px 1px 2px #b8860b;
+}
+
+#jatekvege {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ff4c4c;
+    margin-top: 20px;
+    min-height: 30px;
+    text-shadow: 3px 3px 3px black;
+}
+
+#ujrakezdes{
+    background-color: #1a86f3;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    min-width: 150px;
+}
+
+#ujrakezdes:hover{
+    background-color: #104e8b;
+}
+
+@media (max-width: 600px) {
+    button.valasz {
+        min-width: 100%;
+    }
+}
